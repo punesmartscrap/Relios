@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AMC &amp; Service Reminder — Reliable CCTV &amp; Networks</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: { colors: { obsidian: '#080A0B', graphite: '#15191B', champagne: '#C9A45E', metallic: '#E5CB91', warmwhite: '#F5F2EA', silver: '#A5AAAB', cyanHud: '#00D4FF', emeraldHud: '#00E5A0' } } } };
+  </script>
+  <link rel="stylesheet" href="assets/css/tokens.css" />
+  <link rel="stylesheet" href="assets/css/main.css" />
+</head>
+<body class="bg-obsidian text-warmwhite antialiased min-h-screen flex flex-col">
+  <div id="toast" class="fixed top-20 left-1/2 -translate-x-1/2 z-[90] px-5 py-2.5 rounded-lg bg-graphite border border-champagne/60 text-warmwhite text-xs sm:text-sm shadow-2xl opacity-0 pointer-events-none transition-all duration-300 text-center max-w-[90vw]"></div>
+  <header class="border-b border-white/10 bg-obsidian/95 px-6 h-16 flex items-center justify-between">
+    <a href="index.html" class="font-bold text-champagne">RELIABLE CCTV &amp; NETWORKS</a>
+    <a href="index.html" class="text-xs uppercase tracking-wider text-silver hover:text-warmwhite">&larr; Home</a>
+  </header>
+  <main class="flex-1 max-w-4xl w-full mx-auto px-4 py-16">
+    <div class="glass-card rounded-2xl p-6 sm:p-8 flex flex-col md:flex-row md:items-center justify-between gap-8">
+      <div class="max-w-lg">
+        <p class="font-mono text-xs tracking-[0.24em] uppercase text-emeraldHud mb-2">Returning Client Utility</p>
+        <h1 class="text-2xl sm:text-3xl font-bold text-warmwhite mb-3">AMC &amp; Service Health Reminder</h1>
+        <p class="text-sm text-silver leading-relaxed mb-5">Save your CCTV installation date locally on your device to track your next recommended 6-month preventive maintenance check.</p>
+        <div class="flex flex-col sm:flex-row gap-3">
+          <input id="amc-date-input" type="date" class="rounded-lg bg-obsidian border border-white/20 text-warmwhite px-4 py-3 text-sm focus:border-champagne outline-none" />
+          <button id="amc-save-btn" type="button" class="px-6 py-3 rounded-lg bg-champagne text-obsidian text-xs font-bold tracking-[0.16em] uppercase hover:bg-metallic transition-colors">Save Reminder</button>
+        </div>
+      </div>
+      <div class="bg-obsidian/90 border border-white/10 rounded-xl p-6 min-w-[260px] text-center">
+        <p class="font-mono text-[10px] tracking-[0.2em] uppercase text-silver mb-2">Next Recommended Check</p>
+        <div id="amc-next-date" class="text-2xl font-bold text-warmwhite mb-1">Not Set Yet</div>
+        <p id="amc-status-note" class="text-xs text-silver mb-4">Enter your install date to track.</p>
+        <button id="amc-wa-btn" type="button" class="w-full py-2.5 px-4 rounded-lg border border-champagne/50 text-metallic text-xs font-semibold tracking-wider uppercase hover:bg-champagne/10 transition-colors">Book Service Slot</button>
+      </div>
+    </div>
+  </main>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/amc.js"></script>
+</body>
+</html>
