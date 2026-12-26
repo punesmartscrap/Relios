@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UPI Payment — Reliable CCTV &amp; Networks</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: { colors: { obsidian: '#080A0B', graphite: '#15191B', champagne: '#C9A45E', warmwhite: '#F5F2EA', silver: '#A5AAAB' } } } };
+  </script>
+  <link rel="stylesheet" href="assets/css/tokens.css" />
+  <link rel="stylesheet" href="assets/css/main.css" />
+</head>
+<body class="bg-obsidian text-warmwhite antialiased min-h-screen flex flex-col">
+  <header class="border-b border-white/10 bg-obsidian/95 px-6 h-16 flex items-center justify-between">
+    <a href="index.html" class="font-bold text-champagne">RELIABLE CCTV &amp; NETWORKS</a>
+    <a href="index.html" class="text-xs uppercase tracking-wider text-silver hover:text-warmwhite">&larr; Home</a>
+  </header>
+  <main class="flex-1 max-w-md w-full mx-auto px-4 py-16">
+    <div class="glass-card rounded-2xl p-8 text-center">
+      <h1 class="text-2xl font-bold mb-2">UPI Payment</h1>
+      <p class="text-sm text-silver mb-6">Place your QR code at <code>assets/images/upi-qr.jpg</code> to display it here.</p>
+      <img src="assets/images/upi-qr.jpg" alt="UPI QR Code" class="w-56 h-56 mx-auto rounded-xl border border-champagne/40 object-contain bg-white/5" onerror="this.style.display='none'" />
+    </div>
+  </main>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
